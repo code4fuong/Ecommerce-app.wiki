@@ -140,7 +140,7 @@ class ProductController extends Controller
 ```
 
 
-###- Như vậy, Route – Controller – View tạo thành dòng chảy MVC trong Laravel:
+### - Như vậy, Route – Controller – View tạo thành dòng chảy MVC trong Laravel:
 
  + Người dùng truy cập URL → Route xác định.
 
