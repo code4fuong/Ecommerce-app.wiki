@@ -1,5 +1,5 @@
 # User Story 2
-## 1.Giới thiệu Laravel
+## Giới thiệu Laravel
 
 - Laravel là một trong những framework PHP phổ biến nhất hiện nay, phát triển theo mô hình MVC (Model – View – Controller).
 
@@ -15,7 +15,9 @@
 
 👉 Trong các dự án thương mại điện tử, Laravel thường được sử dụng để xây dựng hệ thống quản lý người dùng, sản phẩm, giỏ hàng và đơn hàng một cách có tổ chức.
 
-## 2.Cài đặt môi trường phát triển Laravel
+
+# User Story 3
+## Cài đặt môi trường phát triển Laravel
 - Yêu cầu hệ thống
 
  + PHP >= 8.0
@@ -49,6 +51,7 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
+# User Story 4
 ## Cấu trúc code Laravel
 ```
 ecommerce/
