@@ -16,7 +16,7 @@ Tích hợp mạnh mẽ với cơ sở dữ liệu (MySQL, PostgreSQL, SQLite, �
 
 Hỗ trợ nhiều framework: Laravel, Symfony, CodeIgniter.
 
-👉 Trong các dự án thương mại điện tử, PHP thường dùng để xử lý đăng nhập, quản lý sản phẩm, giỏ hàng và thanh toán.
+=> Trong các dự án thương mại điện tử, PHP thường dùng để xử lý đăng nhập, quản lý sản phẩm, giỏ hàng và thanh toán.
 
 ## 2 Cú pháp PHP
 
