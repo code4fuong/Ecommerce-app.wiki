@@ -77,8 +77,7 @@ foreach ($products as $item) {
     echo $item . "<br>";
 }
 ```
-
-👉 Trong e-commerce: foreach được dùng để duyệt danh sách sản phẩm trong giỏ hàng.
+- Trong e-commerce: foreach được dùng để duyệt danh sách sản phẩm trong giỏ hàng.
 
 ## 4 Hàm
 
@@ -98,7 +97,7 @@ function discount($price, $percent = 10) {
 echo discount(100000); // 90,000
 ```
 
-👉 Ứng dụng trong e-commerce: viết hàm calculateTotal($cart) để tính tổng tiền trong giỏ hàng.
+- Ứng dụng trong e-commerce: viết hàm calculateTotal($cart) để tính tổng tiền trong giỏ hàng.
 
 ## 5 Vai trò của PHP trong phát triển ứng dụng web
 
@@ -110,7 +109,7 @@ Sinh HTML động hoặc trả về API JSON cho frontend.
 
 Nền tảng của nhiều framework mạnh mẽ (Laravel, Symfony).
 
-👉 Trong dự án e-commerce với Laravel:
+- Trong dự án e-commerce với Laravel:
 
 PHP xử lý logic nghiệp vụ: quản lý sản phẩm, đơn hàng.
 
