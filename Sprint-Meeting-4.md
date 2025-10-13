@@ -14,12 +14,13 @@ Quan hệ (Relationship) – mô tả mối liên kết giữa các thực thể
 ```
 use Illuminate\Database\Eloquent\Model;
 
-class Book extends Model
+class User extends Authenticatable
 {
-    public $fillable =[
-        'bookID',
-        'bookName',
-        'NXB',
+    protected $fillable = [
+        'name',
+        'email',
+        'mobile',
+        'password',
     ];
 }
 ```
