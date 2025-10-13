@@ -29,21 +29,42 @@ php artisan make:middleware CheckAge
 ```
 ### Mẫu code:
 ```
+<?php
+
 namespace App\Http\Middleware;
 
 use Closure;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Session;
+use Symfony\Component\HttpFoundation\Response;
 
-class CheckAge
+class AuthAdmin
 {
-    public function handle(Request $request, Closure $next)
+    /**
+     * Handle an incoming request.
+     *
+     * @param  \Closure(\Illuminate\Http\Request): (\Symfony\Component\HttpFoundation\Response)  $next
+     */
+    public function handle(Request $request, Closure $next): Response
     {
-        if ($request->age < 18) {
-            return redirect('home');
+        if(Auth::check())
+        {
+            if(Auth::user()->utype==='ADM')
+            {
+                return $next($request);
+            }
+            else{
+                Session::flush();
+                return redirect()->route('login');
+            }
         }
-        return $next($request); // Cho phép tiếp tục
+        else{
+            return redirect()->route('login');
+        }
     }
 }
+
 
 ```
 ### Đăng ký Middleware
@@ -51,17 +72,17 @@ class CheckAge
  + Global (toàn cục): trong app/Http/Kernel.php, phần $middleware
 
  + Route middleware: trong $routeMiddleware
-```
-protected $routeMiddleware = [
-    'checkAge' => \App\Http\Middleware\CheckAge::class,
-];
-```
 ### Gắn Middleware vào route:
 
 ```
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware('checkAge');
+Route::middleware(['auth', AuthAdmin::class])->group(function () {
+    Route::get('/admin', [AdminController::class, 'index'])->name('admin.index');
+    Route::get('/admin/brands', [AdminController::class, 'brands'])->name('admin.brands');
+    Route::get('/admin/brand/add', [AdminController::class, 'add_brand'])->name('admin.brand.add');
+    Route::post('/admin/brand/store', [AdminController::class, 'brand_store'])->name('admin.brand.store');
+    Route::get('/admin/brand/edit/{id}', [AdminController::class, 'brand_edit'])->name('admin.brand.edit');
+    Route::put('/admin/brand/update', [AdminController::class, 'brand_update'])->name('admin.brand.update');
+});
 
 ```
 
