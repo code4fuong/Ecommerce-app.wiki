@@ -187,7 +187,8 @@ class AdminController extends Controller
     }
 }
 ```
-![alt]()
+## Demo:
+![alt](https://github.com/code4fuong/MyWebApp/blob/main/Screenshot%202025-10-13%20183925.png)
 
 
 
